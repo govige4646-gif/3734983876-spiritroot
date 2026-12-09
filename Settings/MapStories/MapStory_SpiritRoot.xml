@@ -1,0 +1,23 @@
+<Stories><List>
+    <Story Name="Secrets_SpiritRoot_SeachSoul" Parent="BaseFillingStory">
+        <DisplayName>搜魂秘法</DisplayName>
+        <Desc>[NAME]来到[PLACE]，发现一尊修行者的遗骸，其手中仍紧握着一本泛黄的秘籍。</Desc>
+        <Selections>
+            <li>
+                <Display>取走秘籍</Display>
+                <OKResult>me:AddMsg(XT("[NAME]小心翼翼地取走遗骸手中的秘籍，发现竟是失传已久的搜魂大法。"));me:DropEsoteric("SeachSoul");story:FinishSecret();</OKResult>
+            </li>
+        </Selections>
+    </Story>
+
+    <Story Name="Secrets_SpiritRoot_WildGong" Parent="BaseFillingStory">
+        <DisplayName>野法传承</DisplayName>
+        <Desc>[NAME]来到[PLACE]，感应到此处地下埋藏着一座古老的传承法阵，其中蕴含着一套完整的道统功法。</Desc>
+        <Selections>
+            <li>
+                <Display>接受传承</Display>
+                <OKResult>me:AddMsg(XT("[NAME]踏入法阵，闭目凝神，任由传承之力涌入识海。片刻之后，一套完整的修炼法门已深深烙印在[NAME]的元神之中。"));WorldLua:UnlockRandomGong(4);story:FinishSecret();</OKResult>
+            </li>
+        </Selections>
+    </Story>
+</List></Stories>

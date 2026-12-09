@@ -1,0 +1,187 @@
+<ThingDefs><List>
+    <!-- ============================================================ -->
+    <!-- 伪灵根丹药 — 后天获得伪灵根特性                                     -->
+    <!-- 服用后获得标记Modifier，由Lua在下一OnStep周期处理                    -->
+    <!-- 已有灵根者服用无效（丹药浪费），详见丹描述                           -->
+    <!-- ============================================================ -->
+
+    <!-- 伪金灵丹 — 琅琊果[金] -->
+    <ThingDef Type="Item" Name="Item_Dan_PseudoRoot_Jin" Parent="DanBase">
+        <ThingName>伪金灵丹</ThingName>
+        <TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+        <Desc>以琅琊果与灵草炼制的奇丹，服用后可模拟金灵根之效。然终究是后天之物，无法获得金灵根天生的御器天赋。若服用者已有灵根，此丹将毫无效果，天材地宝付诸东流。</Desc>
+        <Rate>12</Rate>
+        <Beauty>12</Beauty>
+        <ElementKind>Jin</ElementKind>
+        <Item Lable="Dan">
+            <PhysicalLables><li>Smooth2</li><li>Hard1</li><li>GreatThing_Ling</li></PhysicalLables>
+            <Elixir>
+                <Modifier>PseudoRoot_Marker_Jin</Modifier>
+                <Fesistance>0.35</Fesistance>
+            </Elixir>
+            <BeMade>
+                <WorkToMake>400</WorkToMake>
+                <CostItems>
+                    <Item name="Item_MagicHerb" count="40"/>
+                    <Item name="Item_LingStone" count="25"/>
+                    <Item name="Item_JinEssence" count="1"/>
+                </CostItems>
+            </BeMade>
+        </Item>
+    </ThingDef>
+
+    <!-- 伪木灵丹 — 木枯藤[木] -->
+    <ThingDef Type="Item" Name="Item_Dan_PseudoRoot_Mu" Parent="DanBase">
+        <ThingName>伪木灵丹</ThingName>
+        <TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+        <Desc>以木枯藤与灵草炼制的奇丹，服用后可模拟木灵根之效。然终究是后天之物，无法获得木灵根天生的炼器天赋。若服用者已有灵根，此丹将毫无效果，天材地宝付诸东流。</Desc>
+        <Rate>12</Rate>
+        <Beauty>12</Beauty>
+        <ElementKind>Mu</ElementKind>
+        <Item Lable="Dan">
+            <PhysicalLables><li>Smooth2</li><li>Hard1</li><li>GreatThing_Ling</li></PhysicalLables>
+            <Elixir>
+                <Modifier>PseudoRoot_Marker_Mu</Modifier>
+                <Fesistance>0.35</Fesistance>
+            </Elixir>
+            <BeMade>
+                <WorkToMake>400</WorkToMake>
+                <CostItems>
+                    <Item name="Item_MagicHerb" count="40"/>
+                    <Item name="Item_LingStone" count="25"/>
+                    <Item name="Item_MuEssence" count="1"/>
+                </CostItems>
+            </BeMade>
+        </Item>
+    </ThingDef>
+
+    <!-- 伪水灵丹 — 五色金莲[水] -->
+    <ThingDef Type="Item" Name="Item_Dan_PseudoRoot_Shui" Parent="DanBase">
+        <ThingName>伪水灵丹</ThingName>
+        <TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+        <Desc>以五色金莲与灵草炼制的奇丹，服用后可模拟水灵根之效。然终究是后天之物，无法获得水灵根天生的修行天赋。若服用者已有灵根，此丹将毫无效果，天材地宝付诸东流。</Desc>
+        <Rate>12</Rate>
+        <Beauty>12</Beauty>
+        <ElementKind>Shui</ElementKind>
+        <Item Lable="Dan">
+            <PhysicalLables><li>Smooth2</li><li>Hard1</li><li>GreatThing_Ling</li></PhysicalLables>
+            <Elixir>
+                <Modifier>PseudoRoot_Marker_Shui</Modifier>
+                <Fesistance>0.35</Fesistance>
+            </Elixir>
+            <BeMade>
+                <WorkToMake>400</WorkToMake>
+                <CostItems>
+                    <Item name="Item_MagicHerb" count="40"/>
+                    <Item name="Item_LingStone" count="25"/>
+                    <Item name="Item_ShuiEssence" count="1"/>
+                </CostItems>
+            </BeMade>
+        </Item>
+    </ThingDef>
+
+    <!-- 伪火灵丹 — 朱果[火] -->
+    <ThingDef Type="Item" Name="Item_Dan_PseudoRoot_Huo" Parent="DanBase">
+        <ThingName>伪火灵丹</ThingName>
+        <TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+        <Desc>以朱果与灵草炼制的奇丹，服用后可模拟火灵根之效。然终究是后天之物，无法获得火灵根天生的法术天赋。若服用者已有灵根，此丹将毫无效果，天材地宝付诸东流。</Desc>
+        <Rate>12</Rate>
+        <Beauty>12</Beauty>
+        <ElementKind>Huo</ElementKind>
+        <Item Lable="Dan">
+            <PhysicalLables><li>Smooth2</li><li>Hard1</li><li>GreatThing_Ling</li></PhysicalLables>
+            <Elixir>
+                <Modifier>PseudoRoot_Marker_Huo</Modifier>
+                <Fesistance>0.35</Fesistance>
+            </Elixir>
+            <BeMade>
+                <WorkToMake>400</WorkToMake>
+                <CostItems>
+                    <Item name="Item_MagicHerb" count="40"/>
+                    <Item name="Item_LingStone" count="25"/>
+                    <Item name="Item_HuoEssence" count="1"/>
+                </CostItems>
+            </BeMade>
+        </Item>
+    </ThingDef>
+
+    <!-- 伪土灵丹 — 赭黄精[土] -->
+    <ThingDef Type="Item" Name="Item_Dan_PseudoRoot_Tu" Parent="DanBase">
+        <ThingName>伪土灵丹</ThingName>
+        <TexPath>res\Sprs\object\object_PINGdanyao04</TexPath>
+        <Desc>以赭黄精与灵草炼制的奇丹，服用后可模拟土灵根之效。然终究是后天之物，无法获得土灵根天生的体魄优势。若服用者已有灵根，此丹将毫无效果，天材地宝付诸东流。</Desc>
+        <Rate>12</Rate>
+        <Beauty>12</Beauty>
+        <ElementKind>Tu</ElementKind>
+        <Item Lable="Dan">
+            <PhysicalLables><li>Smooth2</li><li>Hard1</li><li>GreatThing_Ling</li></PhysicalLables>
+            <Elixir>
+                <Modifier>PseudoRoot_Marker_Tu</Modifier>
+                <Fesistance>0.35</Fesistance>
+            </Elixir>
+            <BeMade>
+                <WorkToMake>400</WorkToMake>
+                <CostItems>
+                    <Item name="Item_MagicHerb" count="40"/>
+                    <Item name="Item_LingStone" count="25"/>
+                    <Item name="Item_TuEssence" count="1"/>
+                </CostItems>
+            </BeMade>
+        </Item>
+    </ThingDef>
+
+    <!-- 伪空灵丹 — 灵晶[无属性] x10 -->
+    <ThingDef Type="Item" Name="Item_Dan_PseudoRoot_Kong" Parent="DanBase">
+        <ThingName>伪空灵丹</ThingName>
+        <TexPath>res\Sprs\object\object_DAdanyao04</TexPath>
+        <Desc>以十枚灵晶与大量灵草炼制的奇丹，服用后可模拟空灵根之效。然终究是后天之物，无法获得空灵根天生的全能资质。若服用者已有灵根，此丹将毫无效果，天材地宝付诸东流。</Desc>
+        <Rate>13</Rate>
+        <Beauty>13</Beauty>
+        <ElementKind>None</ElementKind>
+        <Item Lable="Dan">
+            <PhysicalLables><li>Smooth2</li><li>Hard1</li><li>GreatThing_Ling</li></PhysicalLables>
+            <Elixir>
+                <Modifier>PseudoRoot_Marker_Kong</Modifier>
+                <Fesistance>0.35</Fesistance>
+            </Elixir>
+            <BeMade>
+                <WorkToMake>600</WorkToMake>
+                <CostItems>
+                    <Item name="Item_MagicHerb" count="60"/>
+                    <Item name="Item_LingStone" count="40"/>
+                    <Item name="Item_LingCrystal" count="10"/>
+                </CostItems>
+            </BeMade>
+        </Item>
+    </ThingDef>
+
+    <!-- 伪混沌灵丹 — 五行天材地宝各一 -->
+    <ThingDef Type="Item" Name="Item_Dan_PseudoRoot_HunDun" Parent="DanBase">
+        <ThingName>伪混沌灵丹</ThingName>
+        <TexPath>res\Sprs\object\object_HULUdanyao03</TexPath>
+        <Desc>以琅琊果、木枯藤、五色金莲、朱果、赭黄精五行齐聚炼制而成，服用后可模拟混沌灵根之效，不受五行约束修炼万般功法。然终究是后天之物，无法获得混沌灵根天生的五维全能。若服用者已有灵根，此丹将毫无效果，五大天材地宝付诸东流。</Desc>
+        <Rate>14</Rate>
+        <Beauty>14</Beauty>
+        <ElementKind>None</ElementKind>
+        <Item Lable="Dan">
+            <PhysicalLables><li>Smooth2</li><li>Hard1</li><li>GreatThing_Ling</li></PhysicalLables>
+            <Elixir>
+                <Modifier>PseudoRoot_Marker_HunDun</Modifier>
+                <Fesistance>0.35</Fesistance>
+            </Elixir>
+            <BeMade>
+                <WorkToMake>1000</WorkToMake>
+                <CostItems>
+                    <Item name="Item_MagicHerb" count="100"/>
+                    <Item name="Item_LingStone" count="80"/>
+                    <Item name="Item_JinEssence" count="1"/>
+                    <Item name="Item_MuEssence" count="1"/>
+                    <Item name="Item_ShuiEssence" count="1"/>
+                    <Item name="Item_HuoEssence" count="1"/>
+                    <Item name="Item_TuEssence" count="1"/>
+                </CostItems>
+            </BeMade>
+        </Item>
+    </ThingDef>
+
+</List></ThingDefs>

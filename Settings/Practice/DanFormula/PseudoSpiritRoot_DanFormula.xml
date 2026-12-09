@@ -1,0 +1,70 @@
+<DanFormulas><List>
+    <!-- ============================================================ -->
+    <!-- 伪灵根丹方 — 全部Normal=1默认已知，无需秘籍解锁                      -->
+    <!-- Level 7(五行)/9(空)/12(混沌) 对应不同炼丹门槛                     -->
+    <!-- ============================================================ -->
+
+    <!-- 伪金灵丹：Level 7, SR=0.2 -->
+    <Dan Name="DanFormula_PseudoRoot_Jin">
+        <Normal>1</Normal>
+        <ItemName>Item_Dan_PseudoRoot_Jin</ItemName>
+        <Level>7</Level>
+        <SuccessRate>0.2</SuccessRate>
+        <Count>1</Count>
+    </Dan>
+
+    <!-- 伪木灵丹：Level 7, SR=0.2 -->
+    <Dan Name="DanFormula_PseudoRoot_Mu">
+        <Normal>1</Normal>
+        <ItemName>Item_Dan_PseudoRoot_Mu</ItemName>
+        <Level>7</Level>
+        <SuccessRate>0.2</SuccessRate>
+        <Count>1</Count>
+    </Dan>
+
+    <!-- 伪水灵丹：Level 7, SR=0.2 -->
+    <Dan Name="DanFormula_PseudoRoot_Shui">
+        <Normal>1</Normal>
+        <ItemName>Item_Dan_PseudoRoot_Shui</ItemName>
+        <Level>7</Level>
+        <SuccessRate>0.2</SuccessRate>
+        <Count>1</Count>
+    </Dan>
+
+    <!-- 伪火灵丹：Level 7, SR=0.2 -->
+    <Dan Name="DanFormula_PseudoRoot_Huo">
+        <Normal>1</Normal>
+        <ItemName>Item_Dan_PseudoRoot_Huo</ItemName>
+        <Level>7</Level>
+        <SuccessRate>0.2</SuccessRate>
+        <Count>1</Count>
+    </Dan>
+
+    <!-- 伪土灵丹：Level 7, SR=0.2 -->
+    <Dan Name="DanFormula_PseudoRoot_Tu">
+        <Normal>1</Normal>
+        <ItemName>Item_Dan_PseudoRoot_Tu</ItemName>
+        <Level>7</Level>
+        <SuccessRate>0.2</SuccessRate>
+        <Count>1</Count>
+    </Dan>
+
+    <!-- 伪空灵丹：Level 9, SR=0.2 -->
+    <Dan Name="DanFormula_PseudoRoot_Kong">
+        <Normal>1</Normal>
+        <ItemName>Item_Dan_PseudoRoot_Kong</ItemName>
+        <Level>9</Level>
+        <SuccessRate>0.2</SuccessRate>
+        <Count>1</Count>
+    </Dan>
+
+    <!-- 伪混沌灵丹：Level 12, SR=0.1 -->
+    <Dan Name="DanFormula_PseudoRoot_HunDun">
+        <Normal>1</Normal>
+        <ItemName>Item_Dan_PseudoRoot_HunDun</ItemName>
+        <Level>12</Level>
+        <SuccessRate>0.1</SuccessRate>
+        <Count>1</Count>
+    </Dan>
+
+</List></DanFormulas>

@@ -1,0 +1,10 @@
+<ModifierDefs><List>
+    <!-- 先天造化丹标记Modifier — 无属性，仅用于Lua检测 -->
+    <Modifier Name="XianTianZaoHua_Marker" Type="Normal">
+        <DisplayName>先天造化标记</DisplayName>
+        <Desc>内部标记，用于检测先天造化丹服用。</Desc>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+    </Modifier>
+</List></ModifierDefs>

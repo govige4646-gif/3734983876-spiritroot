@@ -1,0 +1,87 @@
+<ThingDefs><List>
+    <!-- ============================================================ -->
+    <!-- 灵根凭证物品 — 隐藏不可见，仅用于瓶颈 ItemCost 检查               -->
+    <!-- 7枚专属令牌 + 1枚通用令牌(体修/神修)                              -->
+    <!-- ============================================================ -->
+
+    <!-- 金灵根凭证 — 金系功法结丹用 -->
+    <ThingDef Type="Item" Name="Item_SpiritRootToken_Jin" Parent="ItemBase">
+        <DisplayName>金灵根凭证</DisplayName>
+        <Desc>金灵根的内在凭证，不可见不可交易。</Desc>
+        <MaxStack>1</MaxStack>
+        <SelectAble>0</SelectAble>
+        <VisualAble>0</VisualAble>
+        <Rate>0</Rate>
+    </ThingDef>
+
+    <!-- 木灵根凭证 — 木系功法结丹用 -->
+    <ThingDef Type="Item" Name="Item_SpiritRootToken_Mu" Parent="ItemBase">
+        <DisplayName>木灵根凭证</DisplayName>
+        <Desc>木灵根的内在凭证，不可见不可交易。</Desc>
+        <MaxStack>1</MaxStack>
+        <SelectAble>0</SelectAble>
+        <VisualAble>0</VisualAble>
+        <Rate>0</Rate>
+    </ThingDef>
+
+    <!-- 水灵根凭证 — 水系功法结丹用 -->
+    <ThingDef Type="Item" Name="Item_SpiritRootToken_Shui" Parent="ItemBase">
+        <DisplayName>水灵根凭证</DisplayName>
+        <Desc>水灵根的内在凭证，不可见不可交易。</Desc>
+        <MaxStack>1</MaxStack>
+        <SelectAble>0</SelectAble>
+        <VisualAble>0</VisualAble>
+        <Rate>0</Rate>
+    </ThingDef>
+
+    <!-- 火灵根凭证 — 火系功法结丹用 -->
+    <ThingDef Type="Item" Name="Item_SpiritRootToken_Huo" Parent="ItemBase">
+        <DisplayName>火灵根凭证</DisplayName>
+        <Desc>火灵根的内在凭证，不可见不可交易。</Desc>
+        <MaxStack>1</MaxStack>
+        <SelectAble>0</SelectAble>
+        <VisualAble>0</VisualAble>
+        <Rate>0</Rate>
+    </ThingDef>
+
+    <!-- 土灵根凭证 — 土系功法结丹用 -->
+    <ThingDef Type="Item" Name="Item_SpiritRootToken_Tu" Parent="ItemBase">
+        <DisplayName>土灵根凭证</DisplayName>
+        <Desc>土灵根的内在凭证，不可见不可交易。</Desc>
+        <MaxStack>1</MaxStack>
+        <SelectAble>0</SelectAble>
+        <VisualAble>0</VisualAble>
+        <Rate>0</Rate>
+    </ThingDef>
+
+    <!-- 空灵根凭证 — 无属性功法结丹用 -->
+    <ThingDef Type="Item" Name="Item_SpiritRootToken_Kong" Parent="ItemBase">
+        <DisplayName>空灵根凭证</DisplayName>
+        <Desc>空灵根的内在凭证，不可见不可交易。</Desc>
+        <MaxStack>1</MaxStack>
+        <SelectAble>0</SelectAble>
+        <VisualAble>0</VisualAble>
+        <Rate>0</Rate>
+    </ThingDef>
+
+    <!-- 混沌灵根凭证 — 全功法通用 -->
+    <ThingDef Type="Item" Name="Item_SpiritRootToken_HunDun" Parent="ItemBase">
+        <DisplayName>混沌灵根凭证</DisplayName>
+        <Desc>混沌灵根的内在凭证，不可见不可交易。</Desc>
+        <MaxStack>1</MaxStack>
+        <SelectAble>0</SelectAble>
+        <VisualAble>0</VisualAble>
+        <Rate>0</Rate>
+    </ThingDef>
+
+    <!-- 通用灵根凭证 — 体修/神修功法用（任意灵根持有者均有） -->
+    <ThingDef Type="Item" Name="Item_SpiritRootToken" Parent="ItemBase">
+        <DisplayName>灵根凭证</DisplayName>
+        <Desc>灵根的通用凭证，不可见不可交易。持有此证方可修炼体修或神修功法。</Desc>
+        <MaxStack>1</MaxStack>
+        <SelectAble>0</SelectAble>
+        <VisualAble>0</VisualAble>
+        <Rate>0</Rate>
+    </ThingDef>
+
+</List></ThingDefs>

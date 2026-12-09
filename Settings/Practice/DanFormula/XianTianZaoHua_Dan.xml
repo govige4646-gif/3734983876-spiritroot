@@ -1,0 +1,10 @@
+<DanFormulas><List>
+    <!-- 先天造化丹丹方 — Level 12, SR=0.15 -->
+    <Dan Name="DanFormula_XianTianZaoHua">
+        <Normal>1</Normal>
+        <ItemName>Item_Dan_XianTianZaoHua</ItemName>
+        <Level>12</Level>
+        <SuccessRate>0.15</SuccessRate>
+        <Count>1</Count>
+    </Dan>
+</List></DanFormulas>

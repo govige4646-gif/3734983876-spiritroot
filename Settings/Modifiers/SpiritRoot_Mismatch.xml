@@ -1,0 +1,14 @@
+<ModifierDefs><List>
+    <!-- §3.8 灵根-功法不匹配减益：跨类修炼 -90% 修炼速度 -->
+    <Modifier Name="SpiritRoot_MismatchDebuff" Type="Normal">
+        <DisplayName>灵根不合</DisplayName>
+        <Desc>灵根类型与所修功法不匹配，修炼事倍功半。</Desc>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>1</Display>
+        <Properties>
+            <li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="-0.9"/>
+        </Properties>
+    </Modifier>
+
+</List></ModifierDefs>

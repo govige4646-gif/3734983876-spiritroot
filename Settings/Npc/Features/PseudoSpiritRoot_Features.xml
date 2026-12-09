@@ -1,0 +1,156 @@
+<FeatureDefs><List>
+    <!-- ============================================================ -->
+    <!-- 伪灵根系统 — 7种后天丹药获得的灵根特性                               -->
+    <!-- 与天然灵根完全互斥，无属性加成                                       -->
+    <!-- 每种需与7天然+6其他伪灵根互斥（共13条Mutex）                        -->
+    <!-- ============================================================ -->
+
+    <!-- 伪金灵根 -->
+    <Feature Name="PseudoRoot_Jin" Type="Normal">
+        <DisplayName>伪金灵根</DisplayName>
+        <Desc>通过丹药后天获得的伪金灵根，可修炼金系无上大法。然终究是逆天之举，无法获得金灵根天生的御器天赋。与天生灵根互斥。</Desc>
+        <Mutex>
+            <li>SpiritRoot_Jin</li>
+            <li>SpiritRoot_Mu</li>
+            <li>SpiritRoot_Shui</li>
+            <li>SpiritRoot_Huo</li>
+            <li>SpiritRoot_Tu</li>
+            <li>SpiritRoot_Kong</li>
+            <li>SpiritRoot_HunDun</li>
+            <li>PseudoRoot_Mu</li>
+            <li>PseudoRoot_Shui</li>
+            <li>PseudoRoot_Huo</li>
+            <li>PseudoRoot_Tu</li>
+            <li>PseudoRoot_Kong</li>
+            <li>PseudoRoot_HunDun</li>
+        </Mutex>
+        <!-- 无 ModifierDef — 伪灵根无属性加成 -->
+    </Feature>
+
+    <!-- 伪木灵根 -->
+    <Feature Name="PseudoRoot_Mu" Type="Normal">
+        <DisplayName>伪木灵根</DisplayName>
+        <Desc>通过丹药后天获得的伪木灵根，可修炼木系无上大法。然终究是逆天之举，无法获得木灵根天生的炼器天赋。与天生灵根互斥。</Desc>
+        <Mutex>
+            <li>SpiritRoot_Jin</li>
+            <li>SpiritRoot_Mu</li>
+            <li>SpiritRoot_Shui</li>
+            <li>SpiritRoot_Huo</li>
+            <li>SpiritRoot_Tu</li>
+            <li>SpiritRoot_Kong</li>
+            <li>SpiritRoot_HunDun</li>
+            <li>PseudoRoot_Jin</li>
+            <li>PseudoRoot_Shui</li>
+            <li>PseudoRoot_Huo</li>
+            <li>PseudoRoot_Tu</li>
+            <li>PseudoRoot_Kong</li>
+            <li>PseudoRoot_HunDun</li>
+        </Mutex>
+    </Feature>
+
+    <!-- 伪水灵根 -->
+    <Feature Name="PseudoRoot_Shui" Type="Normal">
+        <DisplayName>伪水灵根</DisplayName>
+        <Desc>通过丹药后天获得的伪水灵根，可修炼水系无上大法。然终究是逆天之举，无法获得水灵根天生的修行天赋。与天生灵根互斥。</Desc>
+        <Mutex>
+            <li>SpiritRoot_Jin</li>
+            <li>SpiritRoot_Mu</li>
+            <li>SpiritRoot_Shui</li>
+            <li>SpiritRoot_Huo</li>
+            <li>SpiritRoot_Tu</li>
+            <li>SpiritRoot_Kong</li>
+            <li>SpiritRoot_HunDun</li>
+            <li>PseudoRoot_Jin</li>
+            <li>PseudoRoot_Mu</li>
+            <li>PseudoRoot_Huo</li>
+            <li>PseudoRoot_Tu</li>
+            <li>PseudoRoot_Kong</li>
+            <li>PseudoRoot_HunDun</li>
+        </Mutex>
+    </Feature>
+
+    <!-- 伪火灵根 -->
+    <Feature Name="PseudoRoot_Huo" Type="Normal">
+        <DisplayName>伪火灵根</DisplayName>
+        <Desc>通过丹药后天获得的伪火灵根，可修炼火系无上大法。然终究是逆天之举，无法获得火灵根天生的法术天赋。与天生灵根互斥。</Desc>
+        <Mutex>
+            <li>SpiritRoot_Jin</li>
+            <li>SpiritRoot_Mu</li>
+            <li>SpiritRoot_Shui</li>
+            <li>SpiritRoot_Huo</li>
+            <li>SpiritRoot_Tu</li>
+            <li>SpiritRoot_Kong</li>
+            <li>SpiritRoot_HunDun</li>
+            <li>PseudoRoot_Jin</li>
+            <li>PseudoRoot_Mu</li>
+            <li>PseudoRoot_Shui</li>
+            <li>PseudoRoot_Tu</li>
+            <li>PseudoRoot_Kong</li>
+            <li>PseudoRoot_HunDun</li>
+        </Mutex>
+    </Feature>
+
+    <!-- 伪土灵根 -->
+    <Feature Name="PseudoRoot_Tu" Type="Normal">
+        <DisplayName>伪土灵根</DisplayName>
+        <Desc>通过丹药后天获得的伪土灵根，可修炼土系无上大法。然终究是逆天之举，无法获得土灵根天生的体魄优势。与天生灵根互斥。</Desc>
+        <Mutex>
+            <li>SpiritRoot_Jin</li>
+            <li>SpiritRoot_Mu</li>
+            <li>SpiritRoot_Shui</li>
+            <li>SpiritRoot_Huo</li>
+            <li>SpiritRoot_Tu</li>
+            <li>SpiritRoot_Kong</li>
+            <li>SpiritRoot_HunDun</li>
+            <li>PseudoRoot_Jin</li>
+            <li>PseudoRoot_Mu</li>
+            <li>PseudoRoot_Shui</li>
+            <li>PseudoRoot_Huo</li>
+            <li>PseudoRoot_Kong</li>
+            <li>PseudoRoot_HunDun</li>
+        </Mutex>
+    </Feature>
+
+    <!-- 伪空灵根 -->
+    <Feature Name="PseudoRoot_Kong" Type="Normal">
+        <DisplayName>伪空灵根</DisplayName>
+        <Desc>通过丹药后天获得的伪空灵根，可修炼无属性无上大法。然终究是逆天之举，无法获得空灵根天生的全能资质。与天生灵根互斥。</Desc>
+        <Mutex>
+            <li>SpiritRoot_Jin</li>
+            <li>SpiritRoot_Mu</li>
+            <li>SpiritRoot_Shui</li>
+            <li>SpiritRoot_Huo</li>
+            <li>SpiritRoot_Tu</li>
+            <li>SpiritRoot_Kong</li>
+            <li>SpiritRoot_HunDun</li>
+            <li>PseudoRoot_Jin</li>
+            <li>PseudoRoot_Mu</li>
+            <li>PseudoRoot_Shui</li>
+            <li>PseudoRoot_Huo</li>
+            <li>PseudoRoot_Tu</li>
+            <li>PseudoRoot_HunDun</li>
+        </Mutex>
+    </Feature>
+
+    <!-- 伪混沌灵根 -->
+    <Feature Name="PseudoRoot_HunDun" Type="Normal">
+        <DisplayName>伪混沌灵根</DisplayName>
+        <Desc>通过丹药后天获得的伪混沌灵根，不受五行约束，天下万般功法皆可修炼。然终究是逆天之举，无法获得混沌灵根天生的五维均衡与全能天赋。与天生灵根互斥。</Desc>
+        <Mutex>
+            <li>SpiritRoot_Jin</li>
+            <li>SpiritRoot_Mu</li>
+            <li>SpiritRoot_Shui</li>
+            <li>SpiritRoot_Huo</li>
+            <li>SpiritRoot_Tu</li>
+            <li>SpiritRoot_Kong</li>
+            <li>SpiritRoot_HunDun</li>
+            <li>PseudoRoot_Jin</li>
+            <li>PseudoRoot_Mu</li>
+            <li>PseudoRoot_Shui</li>
+            <li>PseudoRoot_Huo</li>
+            <li>PseudoRoot_Tu</li>
+            <li>PseudoRoot_Kong</li>
+        </Mutex>
+    </Feature>
+
+</List></FeatureDefs>

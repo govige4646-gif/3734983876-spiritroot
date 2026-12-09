@@ -1,0 +1,175 @@
+<ModifierDefs><List>
+    <!-- ============================================================ -->
+    <!-- 伪灵根标记型Modifier — 无属性，仅用于Lua检测丹药服用              -->
+    <!-- Duration=-1 确保读档后仍存在，MaxStack=1 防止重复服用             -->
+    <!-- ============================================================ -->
+
+    <Modifier Name="PseudoRoot_Marker_Jin" Type="Normal">
+        <DisplayName>伪金灵根标记</DisplayName>
+        <Desc>内部标记，用于检测伪金灵丹服用。</Desc>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Marker_Mu" Type="Normal">
+        <DisplayName>伪木灵根标记</DisplayName>
+        <Desc>内部标记，用于检测伪木灵丹服用。</Desc>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Marker_Shui" Type="Normal">
+        <DisplayName>伪水灵根标记</DisplayName>
+        <Desc>内部标记，用于检测伪水灵丹服用。</Desc>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Marker_Huo" Type="Normal">
+        <DisplayName>伪火灵根标记</DisplayName>
+        <Desc>内部标记，用于检测伪火灵丹服用。</Desc>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Marker_Tu" Type="Normal">
+        <DisplayName>伪土灵根标记</DisplayName>
+        <Desc>内部标记，用于检测伪土灵丹服用。</Desc>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Marker_Kong" Type="Normal">
+        <DisplayName>伪空灵根标记</DisplayName>
+        <Desc>内部标记，用于检测伪空灵丹服用。</Desc>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Marker_HunDun" Type="Normal">
+        <DisplayName>伪混沌灵根标记</DisplayName>
+        <Desc>内部标记，用于检测伪混沌灵丹服用。</Desc>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+    </Modifier>
+
+
+    <!-- ============================================================ -->
+    <!-- 伪灵根属性 Modifier（v3.0 — 独立于标记，不被 RemoveModifier 影响） -->
+    <!-- ============================================================ -->
+
+    <Modifier Name="PseudoRoot_Stat_Jin" Type="Normal">
+        <DisplayName>伪金灵根属性</DisplayName>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+        <Sync>1</Sync>
+        <Properties>
+            <li Name="NpcFight_FabaoPowerAddP" BAddV="0.5"/>
+        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.08"/>
+		<li Name="NpcFight_ShieldResistanceToShui" AddV="-0.05"/>
+		<li Name="NpcFight_ShieldResistanceToTu" AddV="0.08"/>
+		</Properties>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Stat_Mu" Type="Normal">
+        <DisplayName>伪木灵根属性</DisplayName>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+        <Sync>1</Sync>
+        <Properties>
+            <li Name="MaxAge" AddV="50"/>
+        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.08"/>
+		<li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.05"/>
+		<li Name="NpcFight_ShieldResistanceToShui" AddV="0.08"/>
+		</Properties>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Stat_Shui" Type="Normal">
+        <DisplayName>伪水灵根属性</DisplayName>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+        <Sync>1</Sync>
+        <Properties>
+            <li Name="NpcLingMaxValue" AddV="200"/>
+        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.08"/>
+		<li Name="NpcFight_ShieldResistanceToMu" AddV="-0.05"/>
+		<li Name="NpcFight_ShieldResistanceToJin" AddV="0.08"/>
+		</Properties>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Stat_Huo" Type="Normal">
+        <DisplayName>伪火灵根属性</DisplayName>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+        <Sync>1</Sync>
+        <Properties>
+            <li Name="DanMake_SuccessRateAddV" AddV="0.05"/>
+        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.08"/>
+		<li Name="NpcFight_ShieldResistanceToTu" AddV="-0.05"/>
+		<li Name="NpcFight_ShieldResistanceToMu" AddV="0.08"/>
+		</Properties>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Stat_Tu" Type="Normal">
+        <DisplayName>伪土灵根属性</DisplayName>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+        <Sync>1</Sync>
+        <Properties>
+            <li Name="NpcFight_ShieldConversionRate" AddV="0.1"/>
+        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.08"/>
+		<li Name="NpcFight_ShieldResistanceToJin" AddV="-0.05"/>
+		<li Name="NpcFight_ShieldResistanceToHuo" AddV="0.08"/>
+		</Properties>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Stat_Kong" Type="Normal">
+        <DisplayName>伪空灵根属性</DisplayName>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+        <Sync>1</Sync>
+        <Properties>
+            <li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.1"/>
+        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.03"/>
+		<li Name="NpcFight_ShieldResistanceToMu" AddV="-0.03"/>
+		<li Name="NpcFight_ShieldResistanceToShui" AddV="-0.03"/>
+		<li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.03"/>
+		<li Name="NpcFight_ShieldResistanceToTu" AddV="-0.03"/>
+		</Properties>
+    </Modifier>
+
+    <Modifier Name="PseudoRoot_Stat_HunDun" Type="Normal">
+        <DisplayName>伪混沌灵根属性</DisplayName>
+        <MaxStack>1</MaxStack>
+        <Duration>-1</Duration>
+        <Display>0</Display>
+        <Sync>1</Sync>
+        <Properties>
+            <li Name="NpcFight_FabaoPowerAddP" BAddV="0.25"/>
+            <li Name="MaxAge" AddV="25"/>
+            <li Name="NpcLingMaxValue" AddV="100"/>
+            <li Name="DanMake_SuccessRateAddV" AddV="0.025"/>
+            <li Name="NpcFight_ShieldConversionRate" AddV="0.05"/>
+            <li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.05"/>
+        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.05"/>
+		<li Name="NpcFight_ShieldResistanceToMu" AddV="-0.05"/>
+		<li Name="NpcFight_ShieldResistanceToShui" AddV="-0.05"/>
+		<li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.05"/>
+		<li Name="NpcFight_ShieldResistanceToTu" AddV="-0.05"/>
+		</Properties>
+    </Modifier>
+
+</List></ModifierDefs>

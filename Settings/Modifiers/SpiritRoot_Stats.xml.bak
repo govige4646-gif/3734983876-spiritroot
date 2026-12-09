@@ -1,0 +1,870 @@
+<ModifierDefs><List>
+    <!-- 灵根属性 v2.4 — BAddV/BAddP 根基加成 -->
+    <!-- 全部 Display=1 测试中 -->
+
+    <!-- ==================== 金灵根 — 御器专精 ==================== -->
+    <Modifier Name="SpiritRoot_Stat_Jin_1" Type="Normal"><DisplayName>金灵根·下品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_FabaoPowerAddP" BAddV="1.25"/><li Name="NpcFight_FabaoLingRecoverK" BAddV="0.5"/><li Name="NpcFight_FabaoMaxLingAddP" BAddP="0.125"/><li Name="NpcFight_FabaoLingRecoverAddP" BAddP="0.125"/><li Name="NpcLingMaxValue" AddV="500"/>	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.15"/>
+			        <li Name="NpcFight_ShieldResistanceToShui" AddV="0.15"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Jin_2" Type="Normal"><DisplayName>金灵根·中品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_FabaoPowerAddP" BAddV="2.5"/><li Name="NpcFight_FabaoLingRecoverK" BAddV="1.0"/><li Name="NpcFight_FabaoMaxLingAddP" BAddP="0.25"/><li Name="NpcFight_FabaoLingRecoverAddP" BAddP="0.25"/><li Name="NpcLingMaxValue" AddV="1000"/>	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.3"/>
+			        <li Name="NpcFight_ShieldResistanceToShui" AddV="0.3"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Jin_3" Type="Normal"><DisplayName>金灵根·上品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_FabaoPowerAddP" BAddV="3.75"/><li Name="NpcFight_FabaoLingRecoverK" BAddV="1.5"/><li Name="NpcFight_FabaoMaxLingAddP" BAddP="0.375"/><li Name="NpcFight_FabaoLingRecoverAddP" BAddP="0.375"/><li Name="NpcLingMaxValue" AddV="1500"/>	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.5"/>
+			        <li Name="NpcFight_ShieldResistanceToShui" AddV="0.5"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Jin_4" Type="Normal"><DisplayName>金灵根·极品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_FabaoPowerAddP" BAddV="5.0"/><li Name="NpcFight_FabaoLingRecoverK" BAddV="2.0"/><li Name="NpcFight_FabaoMaxLingAddP" BAddP="0.5"/><li Name="NpcFight_FabaoLingRecoverAddP" BAddP="0.5"/><li Name="NpcLingMaxValue" AddV="2000"/>	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.75"/>
+			        <li Name="NpcFight_ShieldResistanceToShui" AddV="0.75"/>
+		</Properties></Modifier>
+
+    <!-- ==================== 木灵根 — 炼器长生 ==================== -->
+    <Modifier Name="SpiritRoot_Stat_Mu_1" Type="Normal"><DisplayName>木灵根·下品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="FabaoMake_QualityAddV" AddV="0.25"/><li Name="FabaoMake_SuccessRateAddV" AddV="0.25"/><li Name="FabaoMake_LingInheritRateAddV" AddV="0.25"/><li Name="FabaoMake_SpeedAddV" AddV="0.25"/><li Name="NpcLingMaxValue" AddV="750"/><li Name="MaxAge" AddV="750"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.15"/>
+			        <li Name="NpcFight_ShieldResistanceToHuo" AddV="0.15"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Mu_2" Type="Normal"><DisplayName>木灵根·中品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="FabaoMake_QualityAddV" AddV="0.5"/><li Name="FabaoMake_SuccessRateAddV" AddV="0.5"/><li Name="FabaoMake_LingInheritRateAddV" AddV="0.5"/><li Name="FabaoMake_SpeedAddV" AddV="0.5"/><li Name="NpcLingMaxValue" AddV="1500"/><li Name="MaxAge" AddV="1500"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.3"/>
+			        <li Name="NpcFight_ShieldResistanceToHuo" AddV="0.3"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Mu_3" Type="Normal"><DisplayName>木灵根·上品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="FabaoMake_QualityAddV" AddV="0.75"/><li Name="FabaoMake_SuccessRateAddV" AddV="0.75"/><li Name="FabaoMake_LingInheritRateAddV" AddV="0.75"/><li Name="FabaoMake_SpeedAddV" AddV="0.75"/><li Name="NpcLingMaxValue" AddV="2250"/><li Name="MaxAge" AddV="2250"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.5"/>
+			        <li Name="NpcFight_ShieldResistanceToHuo" AddV="0.5"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Mu_4" Type="Normal"><DisplayName>木灵根·极品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="FabaoMake_QualityAddV" AddV="1"/><li Name="FabaoMake_SuccessRateAddV" AddV="1.0"/><li Name="FabaoMake_LingInheritRateAddV" AddV="1.0"/><li Name="FabaoMake_SpeedAddV" AddV="1"/><li Name="NpcLingMaxValue" AddV="3000"/><li Name="MaxAge" AddV="3000"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.75"/>
+			        <li Name="NpcFight_ShieldResistanceToHuo" AddV="0.75"/>
+		</Properties></Modifier>
+
+    <!-- ==================== 水灵根 — 修炼法术 ==================== -->
+    <Modifier Name="SpiritRoot_Stat_Shui_1" Type="Normal"><DisplayName>水灵根·下品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_SpellPowerAddP" BAddV="1.25"/><li Name="IntelligenceSkillEXPConstant" BAddP="0.075"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.125"/><li Name="LingAbsorbSpeed" BAddV="0.25"/><li Name="NpcLingMaxValue" AddV="750"/><li Name="MindStateBaseValue" AddV="13"/>	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.15"/>
+			        <li Name="NpcFight_ShieldResistanceToMu" AddV="0.15"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Shui_2" Type="Normal"><DisplayName>水灵根·中品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_SpellPowerAddP" BAddV="2.5"/><li Name="IntelligenceSkillEXPConstant" BAddP="0.15"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.25"/><li Name="LingAbsorbSpeed" BAddV="0.5"/><li Name="NpcLingMaxValue" AddV="1500"/><li Name="MindStateBaseValue" AddV="25"/>	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.3"/>
+			        <li Name="NpcFight_ShieldResistanceToMu" AddV="0.3"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Shui_3" Type="Normal"><DisplayName>水灵根·上品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_SpellPowerAddP" BAddV="3.75"/><li Name="IntelligenceSkillEXPConstant" BAddP="0.225"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.375"/><li Name="LingAbsorbSpeed" BAddV="0.75"/><li Name="NpcLingMaxValue" AddV="2250"/><li Name="MindStateBaseValue" AddV="38"/>	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.5"/>
+			        <li Name="NpcFight_ShieldResistanceToMu" AddV="0.5"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Shui_4" Type="Normal"><DisplayName>水灵根·极品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_SpellPowerAddP" BAddV="5.0"/><li Name="IntelligenceSkillEXPConstant" BAddP="0.3"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.5"/><li Name="LingAbsorbSpeed" BAddV="1.0"/><li Name="NpcLingMaxValue" AddV="3000"/><li Name="MindStateBaseValue" AddV="50"/>	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.75"/>
+			        <li Name="NpcFight_ShieldResistanceToMu" AddV="0.75"/>
+		</Properties></Modifier>
+
+    <!-- ==================== 火灵根 — 炼丹法术 ==================== -->
+    <Modifier Name="SpiritRoot_Stat_Huo_1" Type="Normal"><DisplayName>火灵根·下品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_SpellPowerAddP" BAddV="1.25"/><li Name="DanMake_YieldAddP" AddV="0.125"/><li Name="DanMake_SuccessRateAddV" AddV="0.5"/><li Name="DanMake_SpeedAddV" AddV="0.25"/><li Name="NpcLingMaxValue" AddV="375"/>	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.15"/>
+			        <li Name="NpcFight_ShieldResistanceToTu" AddV="0.15"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Huo_2" Type="Normal"><DisplayName>火灵根·中品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_SpellPowerAddP" BAddV="2.5"/><li Name="DanMake_YieldAddP" AddV="0.25"/><li Name="DanMake_SuccessRateAddV" AddV="1.0"/><li Name="DanMake_SpeedAddV" AddV="0.5"/><li Name="NpcLingMaxValue" AddV="750"/>	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.3"/>
+			        <li Name="NpcFight_ShieldResistanceToTu" AddV="0.3"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Huo_3" Type="Normal"><DisplayName>火灵根·上品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_SpellPowerAddP" BAddV="3.75"/><li Name="DanMake_YieldAddP" AddV="0.375"/><li Name="DanMake_SuccessRateAddV" AddV="1.5"/><li Name="DanMake_SpeedAddV" AddV="0.75"/><li Name="NpcLingMaxValue" AddV="1125"/>	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.5"/>
+			        <li Name="NpcFight_ShieldResistanceToTu" AddV="0.5"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Huo_4" Type="Normal"><DisplayName>火灵根·极品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_SpellPowerAddP" BAddV="5.0"/><li Name="DanMake_YieldAddP" AddV="0.5"/><li Name="DanMake_SuccessRateAddV" AddV="2.0"/><li Name="DanMake_SpeedAddV" AddV="1.0"/><li Name="NpcLingMaxValue" AddV="1500"/>	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.75"/>
+			        <li Name="NpcFight_ShieldResistanceToTu" AddV="0.75"/>
+		</Properties></Modifier>
+
+    <!-- ==================== 土灵根 — 防御阵法 ==================== -->
+    <Modifier Name="SpiritRoot_Stat_Tu_1" Type="Normal"><DisplayName>土灵根·下品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_ShieldConversionRate" BAddV="0.5"/><li Name="NpcFight_ZhenKeyPointNum" AddV="3"/><li Name="NpcFight_ZhenEnginePower" AddV="4"/><li Name="NpcLingMaxValue" AddV="500"/><li Name="MaxAge" AddV="750"/>	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.15"/>
+			        <li Name="NpcFight_ShieldResistanceToJin" AddV="0.15"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Tu_2" Type="Normal"><DisplayName>土灵根·中品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_ShieldConversionRate" BAddV="1.0"/><li Name="NpcFight_ZhenKeyPointNum" AddV="5"/><li Name="NpcFight_ZhenEnginePower" AddV="8"/><li Name="NpcLingMaxValue" AddV="1000"/><li Name="MaxAge" AddV="1500"/>	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.3"/>
+			        <li Name="NpcFight_ShieldResistanceToJin" AddV="0.3"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Tu_3" Type="Normal"><DisplayName>土灵根·上品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_ShieldConversionRate" BAddV="1.5"/><li Name="NpcFight_ZhenKeyPointNum" AddV="8"/><li Name="NpcFight_ZhenEnginePower" AddV="11"/><li Name="NpcLingMaxValue" AddV="1500"/><li Name="MaxAge" AddV="2250"/>	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.5"/>
+			        <li Name="NpcFight_ShieldResistanceToJin" AddV="0.5"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Tu_4" Type="Normal"><DisplayName>土灵根·极品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="NpcFight_ShieldConversionRate" BAddV="2.0"/><li Name="NpcFight_ZhenKeyPointNum" AddV="10"/><li Name="NpcFight_ZhenEnginePower" AddV="15"/><li Name="NpcLingMaxValue" AddV="2000"/><li Name="MaxAge" AddV="3000"/>	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.75"/>
+			        <li Name="NpcFight_ShieldResistanceToJin" AddV="0.75"/>
+		</Properties></Modifier>
+
+    <!-- ==================== 空灵根 — 道行悟道 ==================== -->
+    <Modifier Name="SpiritRoot_Stat_Kong_1" Type="Normal"><DisplayName>空灵根·下品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="AbilityLvAddV" AddV="-37"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.075"/><li Name="MindStateBaseValue" AddV="6"/><li Name="SpeedOfMindStateCoefficient" BAddP="0.05"/><li Name="NpcLingMaxValue" AddV="1000"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.05"/>
+	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.05"/>
+	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.05"/>
+	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.05"/>
+	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.05"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Kong_2" Type="Normal"><DisplayName>空灵根·中品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="AbilityLvAddV" AddV="-75"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.15"/><li Name="MindStateBaseValue" AddV="13"/><li Name="SpeedOfMindStateCoefficient" BAddP="0.1"/><li Name="NpcLingMaxValue" AddV="2000"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.1"/>
+	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.1"/>
+	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.1"/>
+	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.1"/>
+	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.1"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Kong_3" Type="Normal"><DisplayName>空灵根·上品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="AbilityLvAddV" AddV="-112"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.225"/><li Name="MindStateBaseValue" AddV="19"/><li Name="SpeedOfMindStateCoefficient" BAddP="0.15"/><li Name="NpcLingMaxValue" AddV="3000"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.15"/>
+	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.15"/>
+	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.15"/>
+	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.15"/>
+	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.15"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_Kong_4" Type="Normal"><DisplayName>空灵根·极品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="AbilityLvAddV" AddV="-150"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.3"/><li Name="MindStateBaseValue" AddV="25"/><li Name="SpeedOfMindStateCoefficient" BAddP="0.2"/><li Name="NpcLingMaxValue" AddV="4000"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.2"/>
+	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.2"/>
+	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.2"/>
+	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.2"/>
+	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.2"/>
+		</Properties></Modifier>
+
+    <!-- ==================== 混沌灵根 — 天选全才 ==================== -->
+    <Modifier Name="SpiritRoot_Stat_HunDun_1" Type="Normal"><DisplayName>混沌灵根·下品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="AbilityLvAddV" AddV="-25"/><li Name="NpcFight_FabaoPowerAddP" BAddV="0.75"/><li Name="NpcFight_SpellPowerAddP" BAddV="0.75"/><li Name="IntelligenceSkillEXPConstant" BAddP="0.05"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.05"/><li Name="LingAbsorbSpeed" BAddV="0.125"/><li Name="NpcLingMaxValue" AddV="625"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.1"/>
+	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.1"/>
+	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.1"/>
+	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.1"/>
+	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.1"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_HunDun_2" Type="Normal"><DisplayName>混沌灵根·中品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="AbilityLvAddV" AddV="-50"/><li Name="NpcFight_FabaoPowerAddP" BAddV="1.5"/><li Name="NpcFight_SpellPowerAddP" BAddV="1.5"/><li Name="IntelligenceSkillEXPConstant" BAddP="0.1"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.1"/><li Name="LingAbsorbSpeed" BAddV="0.25"/><li Name="NpcLingMaxValue" AddV="1250"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.2"/>
+	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.2"/>
+	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.2"/>
+	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.2"/>
+	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.2"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_HunDun_3" Type="Normal"><DisplayName>混沌灵根·上品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="AbilityLvAddV" AddV="-75"/><li Name="NpcFight_FabaoPowerAddP" BAddV="2.25"/><li Name="NpcFight_SpellPowerAddP" BAddV="2.25"/><li Name="IntelligenceSkillEXPConstant" BAddP="0.15"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.15"/><li Name="LingAbsorbSpeed" BAddV="0.375"/><li Name="NpcLingMaxValue" AddV="1875"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.3"/>
+	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.3"/>
+	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.3"/>
+	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.3"/>
+	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.3"/>
+		</Properties></Modifier>
+    <Modifier Name="SpiritRoot_Stat_HunDun_4" Type="Normal"><DisplayName>混沌灵根·极品</DisplayName><MaxStack>1</MaxStack><Duration>-1</Duration><Display>0</Display><Sync>1</Sync><Properties><li Name="AbilityLvAddV" AddV="-100"/><li Name="NpcFight_FabaoPowerAddP" BAddV="3.0"/><li Name="NpcFight_SpellPowerAddP" BAddV="3.0"/><li Name="IntelligenceSkillEXPConstant" BAddP="0.2"/><li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.2"/><li Name="LingAbsorbSpeed" BAddV="0.5"/><li Name="NpcLingMaxValue" AddV="2500"/>	        <li Name="NpcFight_ShieldResistanceToJin" AddV="-0.4"/>
+	        <li Name="NpcFight_ShieldResistanceToMu" AddV="-0.4"/>
+	        <li Name="NpcFight_ShieldResistanceToShui" AddV="-0.4"/>
+	        <li Name="NpcFight_ShieldResistanceToHuo" AddV="-0.4"/>
+	        <li Name="NpcFight_ShieldResistanceToTu" AddV="-0.4"/>
+		</Properties></Modifier>
+	<!-- ==================== 神修灵根（30种）— v3.0 ==================== -->
+
+	<Modifier Name="SpiritRoot_Stat_ChuangZao_1" Type="Normal">
+		<DisplayName>创造道·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPenaltyAddV" BAddV="-20"/>
+	        <li Name="GodCity_PracticeEffect" BAddV="0.5"/>
+	        <li Name="GodCity_MaxResident" AddV="10"/>
+	        <li Name="NpcLingMaxValue" AddV="-300"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_ChuangZao_2" Type="Normal">
+		<DisplayName>创造道·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPenaltyAddV" BAddV="-20"/>
+	        <li Name="GodCity_PracticeEffect" BAddV="1"/>
+	        <li Name="GodCity_MaxResident" AddV="20"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_CiBei_1" Type="Normal">
+		<DisplayName>慈悲道·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPenaltyAddV" BAddV="-50"/>
+	        <li Name="GodCity_GuardEffect" AddV="1"/>
+	        <li Name="NpcLingMaxValue" AddV="-300"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_CiBei_2" Type="Normal">
+		<DisplayName>慈悲道·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPenaltyAddV" BAddV="-50"/>
+	        <li Name="GodCity_GuardEffect" AddV="2"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_HuiMie_1" Type="Normal">
+		<DisplayName>毁灭道·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPenaltyAddV" BAddV="20"/>
+	        <li Name="GodPractice_GodPowerAddV" BAddV="10"/>
+	        <li Name="GodCity_ThunderAddion" AddV="0.05"/>
+	        <li Name="NpcLingMaxValue" AddV="-300"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_HuiMie_2" Type="Normal">
+		<DisplayName>毁灭道·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPenaltyAddV" BAddV="20"/>
+	        <li Name="GodPractice_GodPowerAddV" BAddV="20"/>
+	        <li Name="GodCity_ThunderAddion" AddV="0.1"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_LunHui_1" Type="Normal">
+		<DisplayName>轮回灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPractice_LingConvert" BAddV="5"/>
+	        <li Name="NpcLingMaxValue" AddV="-200"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_LunHui_2" Type="Normal">
+		<DisplayName>轮回灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPractice_LingConvert" BAddV="10"/>
+	        <li Name="NpcLingMaxValue" AddV="-400"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_LunHui_3" Type="Normal">
+		<DisplayName>轮回灵根·上品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPractice_LingConvert" BAddV="15"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_PingHeng_1" Type="Normal">
+		<DisplayName>平衡道·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPractice_LingConvert" BAddV="3"/>
+	        <li Name="NpcLingMaxValue" BAddV="1000"/>
+	        <li Name="NpcLingMaxValue" AddV="-300"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_PingHeng_2" Type="Normal">
+		<DisplayName>平衡道·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPractice_LingConvert" BAddV="6"/>
+	        <li Name="NpcLingMaxValue" BAddV="2000"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_QiRang_1" Type="Normal">
+		<DisplayName>祈禳灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPractice_GodPowerAddV" BAddV="5"/>
+	        <li Name="NpcLingMaxValue" AddV="-200"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_QiRang_2" Type="Normal">
+		<DisplayName>祈禳灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPractice_GodPowerAddV" BAddV="10"/>
+	        <li Name="NpcLingMaxValue" AddV="-400"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_QiRang_3" Type="Normal">
+		<DisplayName>祈禳灵根·上品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPractice_GodPowerAddV" BAddV="15"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_ShaLu_1" Type="Normal">
+		<DisplayName>杀戮道·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPenaltyAddV" BAddV="30"/>
+	        <li Name="NpcFight_FightSkillSoul" AddV="2"/>
+	        <li Name="NpcLingMaxValue" AddV="-300"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_ShaLu_2" Type="Normal">
+		<DisplayName>杀戮道·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPenaltyAddV" BAddV="30"/>
+	        <li Name="NpcFight_FightSkillSoul" AddV="4"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_TongDi_1" Type="Normal">
+		<DisplayName>通地·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="NpcLingMaxValue" BAddV="2000"/>
+	        <li Name="MiningYieldEfficiency" AddV="0.3"/>
+	        <li Name="NpcLingMaxValue" AddV="-250"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_TongLing_1" Type="Normal">
+		<DisplayName>通灵·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_PracticeEffect" BAddV="0.3"/>
+	        <li Name="NpcFight_ShieldConversionRate" AddV="0.3"/>
+	        <li Name="NpcLingMaxValue" AddV="-250"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_TongTian_1" Type="Normal">
+		<DisplayName>通天·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_ThunderAddion" BAddV="-0.3"/>
+	        <li Name="NpcLingMaxValue" AddV="-250"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_TongXuan_1" Type="Normal">
+		<DisplayName>通玄·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="DeepPracticeSpeedSpecialCoefficient" BAddV="0.15"/>
+	        <li Name="NpcLingMaxValue" AddV="-250"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_TongYou_1" Type="Normal">
+		<DisplayName>通幽·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodPractice_LingConvert" BAddV="8"/>
+	        <li Name="NpcLingMaxValue" AddV="-250"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_YinGuo_1" Type="Normal">
+		<DisplayName>因果灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_MaxResident" AddV="10"/>
+	        <li Name="NpcLingMaxValue" AddV="-200"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_YinGuo_2" Type="Normal">
+		<DisplayName>因果灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_MaxResident" AddV="20"/>
+	        <li Name="NpcLingMaxValue" AddV="-400"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_YinGuo_3" Type="Normal">
+		<DisplayName>因果灵根·上品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_MaxResident" AddV="30"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_YuanLi_1" Type="Normal">
+		<DisplayName>愿力灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_MaxCoreBeliever" AddV="10"/>
+	        <li Name="NpcLingMaxValue" AddV="-200"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_YuanLi_2" Type="Normal">
+		<DisplayName>愿力灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_MaxCoreBeliever" AddV="20"/>
+	        <li Name="NpcLingMaxValue" AddV="-400"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_YuanLi_3" Type="Normal">
+		<DisplayName>愿力灵根·上品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_MaxCoreBeliever" AddV="30"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_ZhanYan_1" Type="Normal">
+		<DisplayName>占验灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_PracticeEffect" AddV="0.5"/>
+	        <li Name="NpcLingMaxValue" AddV="-200"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_ZhanYan_2" Type="Normal">
+		<DisplayName>占验灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_PracticeEffect" AddV="1"/>
+	        <li Name="NpcLingMaxValue" AddV="-400"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_ZhanYan_3" Type="Normal">
+		<DisplayName>占验灵根·上品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="GodCity_PracticeEffect" AddV="1.5"/>
+	        <li Name="NpcLingMaxValue" AddV="-600"/>
+		</Properties>
+	</Modifier>
+
+	<!-- ==================== 体修灵根（30种）— v3.0 ==================== -->
+
+	<Modifier Name="SpiritRoot_Stat_Ba_1" Type="Normal">
+		<DisplayName>霸灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_BodyStrong" BAddV="1"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Ba_2" Type="Normal">
+		<DisplayName>霸灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_BodyStrong" BAddV="2"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.3"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_BaiHu_1" Type="Normal">
+		<DisplayName>白虎血脉·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_AtkPower" BAddV="8"/>
+	        <li Name="BodyPractice_SuperPartAddv_AtkRate" AddV="4"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Di_1" Type="Normal">
+		<DisplayName>狄灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_CatchFaboValue" BAddV="0.5"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Di_2" Type="Normal">
+		<DisplayName>狄灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_CatchFaboValue" BAddV="1"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.3"/>
+		</Properties>
+	</Modifier>
+
+
+	<Modifier Name="SpiritRoot_Stat_FengHuang_1" Type="Normal">
+		<DisplayName>凤凰血脉·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_BodyRecover" BAddV="3"/>
+	        <li Name="MaxAge" BAddV="50"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_GongDe_1" Type="Normal">
+		<DisplayName>功德体·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_DefPower" BAddV="2"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.25"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Gu_1" Type="Normal">
+		<DisplayName>古灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_QuenchingSpeed" BAddV="0.5"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Gu_2" Type="Normal">
+		<DisplayName>古灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_QuenchingSpeed" BAddV="1"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.3"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Huan_1" Type="Normal">
+		<DisplayName>幻灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_AtkRate" BAddV="5"/>
+	        <li Name="NpcFight_BaseDodgeChance" AddV="0.03"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Huan_2" Type="Normal">
+		<DisplayName>幻灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_AtkRate" BAddV="10"/>
+	        <li Name="NpcFight_BaseDodgeChance" AddV="0.06"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.3"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Huang_1" Type="Normal">
+		<DisplayName>荒灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_DefPower" BAddV="5"/>
+	        <li Name="BodyPractice_SuperPartAddv_DefRate" AddV="3"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Huang_2" Type="Normal">
+		<DisplayName>荒灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_DefPower" BAddV="10"/>
+	        <li Name="BodyPractice_SuperPartAddv_DefRate" AddV="6"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.3"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Jue_1" Type="Normal">
+		<DisplayName>绝灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_ArmorPenetration" BAddV="5"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Jue_2" Type="Normal">
+		<DisplayName>绝灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_ArmorPenetration" BAddV="10"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.3"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Man_1" Type="Normal">
+		<DisplayName>蛮灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_AtkPower" BAddV="5"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Man_2" Type="Normal">
+		<DisplayName>蛮灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_AtkPower" BAddV="10"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.3"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_MoShen_1" Type="Normal">
+		<DisplayName>魔神体·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_QuenchingSpeed" BAddV="0.3"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.25"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_QiLin_1" Type="Normal">
+		<DisplayName>麒麟血脉·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_AtkPower" BAddV="3"/>
+	        <li Name="BodyPractice_SuperPartAddv_DefPower" BAddV="3"/>
+	        <li Name="BodyPractice_SuperPartAddv_AtkRate" AddV="2"/>
+	        <li Name="BodyPractice_SuperPartAddv_DefRate" AddV="2"/>
+	        <li Name="BodyPractice_SuperPartAddv_ArmorPenetration" BAddV="3"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_QingLong_1" Type="Normal">
+		<DisplayName>青龙血脉·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_RecoverZhenQi" BAddV="5"/>
+	        <li Name="BodyPratice_BodyRecover" AddV="0.5"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_QingLuan_1" Type="Normal">
+		<DisplayName>青鸾血脉·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_RecoverZhenQi" BAddV="3"/>
+	        <li Name="MoveSpeed" AddV="0.5"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_ShaSheng_1" Type="Normal">
+		<DisplayName>杀生体·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_SuperPartAddv_AtkPower" BAddV="2"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.25"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Tun_1" Type="Normal">
+		<DisplayName>吞灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_EatItemMaxRate" BAddV="1"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Tun_2" Type="Normal">
+		<DisplayName>吞灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_EatItemMaxRate" BAddV="2"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.3"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_XianRen_1" Type="Normal">
+		<DisplayName>仙人体·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="MaxAge" BAddV="150"/>
+	        <li Name="BodyPratice_BodyRecover" BAddV="5"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.25"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_XuanWu_1" Type="Normal">
+		<DisplayName>玄武血脉·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPratice_MaxZhenQi" BAddV="1000"/>
+	        <li Name="BodyPratice_DefenseRecoverZhenQi" AddV="3"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.2"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Zhan_1" Type="Normal">
+		<DisplayName>战灵根·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="NpcFight_FightSkillSoul" AddV="3"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.15"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_Zhan_2" Type="Normal">
+		<DisplayName>战灵根·中品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="NpcFight_FightSkillSoul" AddV="6"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.3"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SpiritRoot_Stat_ZhuQue_1" Type="Normal">
+		<DisplayName>朱雀血脉·下品</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Sync>1</Sync>
+		<Properties>
+	        <li Name="BodyPractice_AngerFireEffectAddp" BAddV="0.3"/>
+	        <li Name="BodyPractice_AngerFireDuration" AddV="0.5"/>
+	        <li Name="NpcFight_SpellPowerAddP" AddP="-0.2"/>
+		</Properties>
+	</Modifier>
+
+</List></ModifierDefs>

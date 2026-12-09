@@ -1,0 +1,32 @@
+<ThingDefs><List>
+    <!-- 先天造化丹 — 伪灵根→天然灵根进化 -->
+    <ThingDef Type="Item" Name="Item_Dan_XianTianZaoHua" Parent="DanBase">
+        <ThingName>先天造化丹</ThingName>
+        <TexPath>res\Sprs\object\object_HULUdanyao03</TexPath>
+        <Desc>以混沌龙玉与五行灵植精华炼制的逆天神丹。伪灵根者服用后可洗去后天之伪，重塑先天真灵根——从此不再是伪灵根，而是真正的天赐之资！然此丹只能作用于伪灵根者，天生灵根者或本无灵根者服用均无效果，天材地宝将付诸东流。</Desc>
+        <Rate>14</Rate>
+        <Beauty>14</Beauty>
+        <ElementKind>None</ElementKind>
+        <Item Lable="Dan">
+            <PhysicalLables><li>Smooth2</li><li>Hard1</li><li>GreatThing_Ling</li></PhysicalLables>
+            <Elixir>
+                <Modifier>XianTianZaoHua_Marker</Modifier>
+                <Fesistance>0</Fesistance>
+            </Elixir>
+            <BeMade>
+                <WorkToMake>1200</WorkToMake>
+                <CostItems>
+                    <Item name="Item_MagicHerb" count="100"/>
+                    <Item name="Item_LingStone" count="100"/>
+                    <Item name="Item_LingCrystal" count="5"/>
+                    <Item name="Item_BossZhuLong_LongYu" count="1"/>
+                    <Item name="Item_JinEssence" count="5"/>
+                    <Item name="Item_MuEssence" count="5"/>
+                    <Item name="Item_ShuiEssence" count="5"/>
+                    <Item name="Item_HuoEssence" count="5"/>
+                    <Item name="Item_TuEssence" count="5"/>
+                </CostItems>
+            </BeMade>
+        </Item>
+    </ThingDef>
+</List></ThingDefs>
